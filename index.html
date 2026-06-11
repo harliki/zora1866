@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="bg">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Възрожденско читалище „Зора – 1866"</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <div class="inner">
+      <a href="tel:082824161">📞 082 824 161</a>
+      <a href="mailto:zorarousse@abv.bg">✉ zorarousse@abv.bg</a>
+      <div class="social">
+        <button class="topbar-btn lang-btn notranslate" id="btn-bg" onclick="setLang('bg')">🇧🇬 БГ</button>
+        <button class="topbar-btn lang-btn notranslate" id="btn-en" onclick="setLang('en')">🇬🇧 EN</button>
+        <button class="topbar-btn" id="btn-dark" onclick="toggleDark()">🌙 Тъмен режим</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-inner">
+      <div class="logo-wrap">
+        <img class="logo-img" src="images/logo.png" alt="Зора лого">
+      </div>
+      <div class="header-text">
+        <h1>
+          <a href="index.html">Възрожденско читалище „Зора – 1866" </a>
+        </h1>
+        <p>
+          гр. Русе, ул. „Духовно възраждане" № 1
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-inner" id="nav-inner">
+      <button class="nav-toggle" id="nav-toggle" aria-label="Меню">☰</button>
+      <div class="nav-item"><a href="index.html">Начало</a></div>
+      <div class="nav-item"><a href="novini.html">Новини</a></div>
+      <div class="nav-item"><a href="kalendar.html">Културен календар</a></div>
+      <div class="nav-item"><a href="grupi.html">Групи и клубове</a></div>
+      <div class="nav-item"><a href="ekip.html">Екип</a></div>
+      <div class="nav-item"><a href="galeriya.html">Галерия</a></div>
+      <div class="nav-item"><a href="istoria.html">История</a></div>
+      <div class="nav-item"><a href="kontakti.html">Контакти</a></div>
+    </div>
+  </nav>
+
+  <!-- HERO SLIDER -->
+  <div class="hero" id="hero">
+    <div class="slide slide-1 active"><img src="images/photoInd1.jpg" alt="Slide 1"></div>
+    <div class="slide slide-2"><img src="images/photoInd2.jpg" alt="Slide 2"></div>
+    <div class="slide slide-3"><img src="images/photoInd3.jpg" alt="Slide 3"></div>
+    <div class="slide slide-4"><img src="images/photoInd4.jpg" alt="Slide 4"></div>
+    <div class="slider-arrows">
+      <button id="prev-btn">&#8592;</button>
+      <button id="next-btn">&#8594;</button>
+    </div>
+    <div class="slider-dots" id="dots">
+      <button class="active"></button>
+      <button></button>
+      <button></button>
+      <button></button>
+    </div>
+  </div>
+
+  <!-- NEWS SLIDER -->
+  <section class="news-slider-section">
+    <div class="ns-header">
+      <div class="ns-eyebrow">Новини</div>
+      <h2 class="ns-title">Последни събития</h2>
+      <div class="ns-arrows">
+        <button class="ns-prev" aria-label="Предишни">&#8592;</button>
+        <button class="ns-next" aria-label="Следващи">&#8594;</button>
+      </div>
+    </div>
+    <div class="ns-track-wrap">
+      <div class="ns-track" id="nsTrack">
+
+        <a class="ns-card" href="news-1.html">
+          <div class="ns-thumb"><img src="news/news1.jpg" alt=""></div>
+          <div class="ns-body">
+            <span class="ns-date">01 Юни 2025</span>
+            <h3>Годишен концерт на читалищните състави</h3>
+            <p>Традиционният годишен концерт събра над 300 зрители в препълнената зала на читалището.</p>
+          </div>
+        </a>
+
+        <a class="ns-card" href="news-2.html">
+          <div class="ns-thumb"><img src="news/news2.jpg" alt=""></div>
+          <div class="ns-body">
+            <span class="ns-date">18 Май 2025</span>
+            <h3>Нова изложба – „Русе през вековете"</h3>
+              <p>Фотографска изложба, посветена на 160-годишния юбилей на читалището, открита в галерията.</p>
+          </div>
+        </a>
+
+        <a class="ns-card" href="news-3.html">
+          <div class="ns-thumb"><img src="news/news3.jpg" alt=""></div>
+          <div class="ns-body">
+            <span class="ns-date">05 Май 2025</span>
+            <h3>Детски фолклорен фестивал</h3>
+            <p>Над 15 детски групи от региона участваха в третото издание на фестивала за народни танци.</p>
+          </div>
+        </a>
+
+        <a class="ns-card" href="news-4.html">
+          <div class="ns-thumb"><img src="news/news4.jpg" alt=""></div>
+          <div class="ns-body">
+            <span class="ns-date">22 Апр 2025</span>
+            <h3>Среща-разговор с местни писатели</h3>
+            <p>Литературният клуб организира вечер на живото слово с трима русенски автори.</p>
+          </div>
+        </a>
+
+        <a class="ns-card" href="news-5.html">
+          <div class="ns-thumb"><img src="news/news5.jpg" alt=""></div>
+          <div class="ns-body">
+            <span class="ns-date">10 Апр 2025</span>
+            <h3>Великденски работилници за деца</h3>
+            <p>Десетки деца се включиха в традиционните работилници за украса на яйца и обреден хляб.</p>
+          </div>
+        </a>
+
+        <a class="ns-card" href="news-6.html">
+          <div class="ns-thumb"><img src="news/news6.jpg" alt=""></div>
+          <div class="ns-body">
+            <span class="ns-date">28 Мар 2025</span>
+            <h3>Награди от Национален фолклорен преглед</h3>
+            <p>Танцовият ансамбъл завоюва две първи места на националния преглед в Пловдив.</p>
+          </div>
+        </a>
+
+        <a class="ns-card" href="news-7.html">
+          <div class="ns-thumb"><img src="news/news7.jpg" alt=""></div>
+          <div class="ns-body">
+            <span class="ns-date">14 Мар 2025</span>
+            <h3>Честване на 3 март в читалището</h3>
+            <p>Тържествена програма, посветена на Националния празник, с участие на всички самодейни колективи.</p>
+          </div>
+        </a>
+
+        <a class="ns-card" href="news-8.html">
+          <div class="ns-thumb"><img src="news/news8.jpg" alt=""></div>
+          <div class="ns-body">
+            <span class="ns-date">01 Мар 2025</span>
+            <h3>Мартеница – традиция жива</h3>
+            <p>Мастер клас по плетене на мартеници привлече над 80 участници от всички възрастови групи.</p>
+          </div>
+        </a>
+
+        <a class="ns-card" href="news-9.html">
+          <div class="ns-thumb"><img src="news/news9.jpg" alt=""></div>
+          <div class="ns-body">
+            <span class="ns-date">15 Фев 2025</span>
+            <h3>Зимен бал – 159 години традиция</h3>
+            <p>Тържественият зимен бал събра членове, приятели и гости на читалището за незабравима вечер.</p>
+          </div>
+        </a>
+
+      </div>
+    </div>
+    <div class="ns-dots" id="nsDots"></div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+
+      <div class="footer-sitemap">
+        <h4>Карта на сайта</h4>
+        <ul>
+          <li><a href="istoria.html">История</a></li>
+          <li><a href="ekip.html">Екип</a></li>
+          <li><a href="novini.html">Новини</a></li>
+          <li><a href="galeriya.html">Галерия</a></li>
+          <li><a href="kalendar.html">Културен календар</a></li>
+          <li><a href="grupi.html">Групи и клубове</a></li>
+          <li><a href="kontakti.html">Контакти</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contacts">
+        <h4>Контакти</h4>
+        <div class="contact-item">
+          <span>📍</span>
+          <p>
+            <strong>Адрес</strong>
+            <span № 1">гр. Русе 7000, ул. „Духовно възраждане" № 1</span>
+          </p>
+        </div>
+        <div class="contact-item">
+          <span>📞</span>
+          <p><strong>Телефон</strong>082 824 161</p>
+        </div>
+        <div class="contact-item">
+          <span>✉</span>
+          <p><strong>Имейл</strong>zorarousse@abv.bg</p>
+        </div>
+      </div>
+
+      <div class="footer-map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d274.0037646057993!2d25.9492536!3d43.8493901!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40ae60c568a75533%3A0xb7fafd34ff1b2ae7!2sChitalishte%20Zora!5e0!3m2!1sen!2sbg!4v1717430000000!5m2!1sen!2sbg"
+          allowfullscreen="" loading="lazy"></iframe>
+      </div>
+
+    </div>
+
+    <div class="footer-social-bottom">
+  <a href="https://www.facebook.com/profile.php?id=100056050612445&locale=bg_BG" target="_blank" rel="noopener noreferrer">
+    📘 Facebook
+  </a>
+  <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+    🅾 Instagram
+  </a>
+  <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">
+    ▶️ Youtube
+  </a>
+</div>
+
+    <div class="footer-bottom" – гр. Русе | Всички права запазени Зора – 1866" – Ruse | All rights reserved">
+      &copy; 2026 Читалище „Зора – 1866" – гр. Русе | Всички права запазени
+    </div>
+  </footer>
+
+  <!-- Hidden Google Translate mount point -->
+  <div id="google_translate_element" style="display:none;"></div>
+
+  <script>
+    // Mobile nav
+    const toggle = document.getElementById('nav-toggle');
+    const navInner = document.getElementById('nav-inner');
+    toggle.addEventListener('click', () => navInner.classList.toggle('open'));
+    document.querySelectorAll('.nav-item > span').forEach(s => {
+      s.addEventListener('click', () => {
+        if (window.innerWidth <= 640) s.parentElement.classList.toggle('open');
+      });
+    });
+
+    // Hero slider
+    const slides = document.querySelectorAll('.slide');
+    const dots = document.querySelectorAll('#dots button');
+    let cur = 0, heroTimer;
+
+    function goTo(n) {
+      slides[cur].classList.remove('active');
+      dots[cur].classList.remove('active');
+      cur = (n + slides.length) % slides.length;
+      slides[cur].classList.add('active');
+      dots[cur].classList.add('active');
+    }
+    function restartHero() {
+      clearInterval(heroTimer);
+      heroTimer = setInterval(() => goTo(cur + 1), 4000);
+    }
+
+    document.getElementById('prev-btn').addEventListener('click', () => { goTo(cur - 1); restartHero(); });
+    document.getElementById('next-btn').addEventListener('click', () => { goTo(cur + 1); restartHero(); });
+    dots.forEach((d, i) => d.addEventListener('click', () => { goTo(i); restartHero(); }));
+    restartHero();
+
+    // News slider
+    (function () {
+      const track = document.getElementById('nsTrack');
+      const dotsWrap = document.getElementById('nsDots');
+      if (!track) return;
+
+      const getVisible = () => window.innerWidth <= 560 ? 1 : window.innerWidth <= 860 ? 2 : 3;
+      const cards = track.querySelectorAll('.ns-card');
+      const total = cards.length;
+      let curNews = 0, nsTimer;
+
+      function maxPage() { return total - getVisible(); }
+
+      function buildDots() {
+        dotsWrap.innerHTML = '';
+        const pages = maxPage() + 1;
+        for (let i = 0; i < pages; i++) {
+          const b = document.createElement('button');
+          b.setAttribute('aria-label', 'Страница ' + (i + 1));
+          if (i === curNews) b.classList.add('active');
+          b.addEventListener('click', () => { goNews(i); restartNews(); });
+          dotsWrap.appendChild(b);
+        }
+      }
+
+      function goNews(n) {
+        const max = maxPage();
+        curNews = (n + (max + 1)) % (max + 1);
+        const cardW = cards[0].getBoundingClientRect().width;
+        const gap = 22;
+        track.style.transform = `translateX(-${curNews * (cardW + gap)}px)`;
+        dotsWrap.querySelectorAll('button').forEach((b, i) =>
+          b.classList.toggle('active', i === curNews)
+        );
+      }
+
+      document.querySelector('.ns-prev').addEventListener('click', () => { goNews(curNews - 1); restartNews(); });
+      document.querySelector('.ns-next').addEventListener('click', () => { goNews(curNews + 1); restartNews(); });
+
+      function restartNews() {
+        clearInterval(nsTimer);
+        nsTimer = setInterval(() => goNews(curNews + 1), 4000);
+      }
+
+      buildDots();
+      window.addEventListener('resize', () => { buildDots(); goNews(curNews); });
+      restartNews();
+    })();
+
+    // Dark mode
+    function toggleDark() {
+      document.body.classList.toggle('dark-mode');
+      const btn = document.getElementById('btn-dark');
+      const isDark = document.body.classList.contains('dark-mode');
+      btn.textContent = isDark ? '☀️ Светъл режим' : '🌙 Тъмен режим';
+      localStorage.setItem('darkMode', isDark ? '1' : '0');
+    }
+
+    (function () {
+      if (localStorage.getItem('darkMode') === '1') {
+        document.body.classList.add('dark-mode');
+        const btn = document.getElementById('btn-dark');
+        if (btn) btn.textContent = '☀️ Светъл режим';
+      }
+    })();
+
+    // Language
+      const googCookie = document.cookie.split('; ').find(r => r.startsWith('googtrans='));
+      let currentLang = (googCookie && googCookie.includes('/en')) ? 'en' : 'bg';
+
+      function highlightActiveLang() {
+        document.getElementById('btn-bg').style.background = currentLang === 'bg' ? 'rgba(255,255,255,0.35)' : 'rgba(255,255,255,0.14)';
+        document.getElementById('btn-en').style.background = currentLang === 'en' ? 'rgba(255,255,255,0.35)' : 'rgba(255,255,255,0.14)';
+      }
+      highlightActiveLang();
+
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement({
+          pageLanguage: 'bg',
+          includedLanguages: 'en',
+          autoDisplay: false,
+          layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+        }, 'google_translate_element');
+      }
+
+      function setGoogTransCookie(value) {
+        document.cookie = 'googtrans=' + value + '; path=/';
+        document.cookie = 'googtrans=' + value + '; path=/; domain=' + location.hostname;
+      }
+
+      function setLang(lang) {
+        if (lang === 'en') {
+          setGoogTransCookie('/bg/en');
+        } else {
+          setGoogTransCookie('/bg/bg');
+        }
+        location.reload();
+      }
+  </script>
+
+  <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
+
+</body>
+
+</html>
